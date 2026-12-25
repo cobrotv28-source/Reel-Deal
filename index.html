@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reel Deal Fishing</title>
+<meta name="claude:search" content="A fishing simulator game. Cast, hook a fish when it bites, hold to reel it in without snapping the line, earn coins and buy upgrades. Bright cartoon-style lake with a boat.">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAUp0lEQVR4nO2dfXScVZ3Hv797n+eZmUxeppkkLX2BQqENBWwrLbTYVzcWYZEVOYsou6Du8YjrUvQI4uLBxfWIgnjEuu7B5aw9sLsKLtCzXZSqYSttpaUFSwVLiqUU2mKaZPIyyWTmmee59+4fk4Q0zSTz8sxbcj9n/uCUyTPPzPN57v099/7u79LTbytMexRgEBaHsKAGnQns7gCV+pTKAVbqEygXJFBvgYBGH2b5IfQto+VIQYArcagPUoEITX5oN6DlGIERum04EgDmBVFlaD+0HMMQkJR4awAAfBwLqiGnvR1ajvdghDcHYAsAOLcaFpvujYeW4z0IGHRxPAYAJkO9b7o3HlqO0yCgIwEFMMKiWvDp/USr5TgNTmhPoDMBAPU++Pi07lm0HGMRCh0JAOCE86Z3WKrlGAsnvBPTYSmg5TgTAmJlH5YqQALu6S8Fjz02PD3aFCEVli6oHQpLUyFIOZBywoAyEA/TyXocA3jq/wgY76j3uzBt+Bm8mRvScozDSFja5B8KSxOi9FNxEjCRqKd3LsDuGThuwiEkRmlAC+l5AfMYLj+qViQRFGB59gukZ2XHxVW4sA4XhwCgrQ+v9sIonR0KANRsen0ptvowSHCG72o6440KEA4CXVj4svqojWA+fuiYY3zGhKXB0k21SIDBWUX/dTn+w49+ggJMgMbrOghggGnCOQt/+BB9fw61uXl8tJZjfFJh6chUy9nB0kziS4DDWUmPn4WDBAJ4ZuEEAYYPAyvw07l5+KHlSAsnHB0YcqLJX4LR0hEzZuEPgJV9lMk5kpfl4YeWIy0E2ALdNgA0+oudAaQAE4lRZuTGkB/z6HWZ/R9rOSZCKByOQioQip0B5AIL6YVZeCUPM1JwDvtSPOVDPFs/tBwTMSYDqGhhqQDm0JHzsRPweXE8w0T/pfQ0Q3bdi5ZjIsZkABUtLFXATBwxMODRaBYA1oQ/+RDP6vS1HJPAih6WKiCIgXk4AJjeHZVxDJ5H+2U2bZ+WYxKKH5YK4Bz6vQ/dXl8dfi5e9MHO/PS1HJMjFN6IQqFIYSlBWYgX4sgcDoeT+fu1HJPDCaeGM4AKnZiuAB/ss3GgANNezMDAfDogMv8Dr89gajKSAVSExHSCYtnc39mQ3ZG1HBlR9AygwsW9WRxZy5ERFZEB5DlajkwpZmI6Q+aBQVaorI6s5ciU4iSmE+DCjGA+kMNkyMQoiUAX5md+ybUcWVCcxPQkjG7Mg/eNh5IwI+rszJs8LUcWFCcsZUA35ipYXucLix7MdbPpD7UcWVCcsJQD7er8TizytPFQEtZhrBPZDJ9oObJjTFjKChOWCrAOLECWk6gTIl1Udat5WV1vLUd2pMLSrgQANBRsqoUDR9XyLiyGN6NhCqAD+KgDMyuZtRxZIwufAURAEv42bBDwedG5OH/GxSfVhSzLsTUtR9YUJwOIA39W5+3DTQJWfn4k2/G+F9Vf5zDqquXImqJlABnACdW8D5/Mw49kO963V90oYOUQHWk5cqFoGUCj/DCzjD8UkBg2w8ztMms5cqGYGUAGcFI178EtHVgEJIaXTE+ABGwB83VcvS8PM6DXyuZMKjE97AMjNPlxsiDZOUOkRj66cc559EIj3mrCGwQb4AAfFoUAlXr0tVH/NpZ24oKT6nwjv7tfr5XNkVTR4ytnw8dhCzzXXvDF1goQAIeaRX8K4e0w3j19lb35DpY58L+tLo2hmnnRKWg5ckcoXBxCcx0AvNaL1/uKtNhaDq24Vwbio1fZJ+BXGS+YzAQdc+RO8RPThz4XMAAFSqIqicDwy88Bw9M0IS1H7owJS2cWvWI6nf7yHC1HXoxOTF845UpTajnyYnRi+tQrTanlyJcpXJpSy5EvU7g0pZYjX6ZwYrqWwwOmasV0LYcHTNWK6VoObxgTlk6NLeIMS0+9eYEJtCdwIcCBc6vxdgxOIdc0Fgdj+x+Pl/ocpghJIeML6q65IOTjiA/0/uJon59XdsNsbP/jW6U+hymCUOrQyUDLuZcGDD7DlM+9fowRVXTjYVgGL/U5TBEU0BN3DrYPrJxbt3r+jI3nNz53NGJVcuNRwadebhCQcOUjL51ICsmJVs4NuRU+4qHl8BKL0yvt0ajtAvjIosZ5tX6pKtgPLYeXEFFvwv35a6cUEK4yr21uirueL5YvHloOjzE5PfFae8IVAFbOCwUMVrlNh5bDYxhRZDB5sH0AwKp5devm1zuiUhsPLYfHTKWwVMvhPWPC0rm1flGZYamWw3tGwlIA4SrzE5ec5VTmXIuWoyCYnH726p8jgw6AGy6eGfIbqgIbDy1HQeBEJ6KJ/z3cCaDWZyydVZuswMZDy1EoDEZ7T/QKpSzOPrt8rr8Cn2m1HIXC5Oz5Y917jvcBWDKrOlxlVdxoqZajUBAQd+Xe470A/Ab/+MWzKi4s1XIUkIDBtrV1RAYdqsywVMtRQBjR8UoOS7UchaWiw1ItR2ExOfvtse79J6KowLBUy1FYCHCFeuTlE0khU2FpsnLm4bQcBWdkqoWAGy+ZNaemYjKAtBwFZ3QGUH3A/KvKyQDKSw5V8SszxiIVy/yV+dev0Ayg3Jc0MUgFchXnVBn3wQhSDd0SruKuei/5npFqMHtYpl9HDYhgvxuk4bWPBFgsmfKFSNGoNZEjGUAr59alMoAqIjE9RzmkYvVW75fOefSbRz8/KAIGFWjbKQ9QIKVIAUlpKRAjmTLAkcb7a19fUntIKgOAUvCx5LWNO3w8qdTkTQJj7sHo4gPRCw0mABCULa1tnRtsYRHJEW8MEqkfJyHcR1468f6zaizOVs4N/epIl1X2a0Jo8Q935/BnUrGQGf2/5Z/e2/e+L7b9Y1z4Tebh/g/5IhVL2SBBNUasmg9azLm2cYfFHIuGDJCK1RgxH4+NXrYopZV5g89JYPRdoajHmSEVG/HG4vbB6OID/RcyyI5kyG+Yz92yZHY1RQad6352oHMwycp70VNeK2UHhX9DePf3Fj1wz5HbI8m60vqRaiFcxSVY2OwN8MS1jTs4iaU1bUtqDgFshtkDUhg2gACpyBGBnD9RKjZmu/laYyD1H+vrX1wffgFQtggOuFVJaW7r3DDooOPdq2cv/EgqMX3ziyeCJsu4FysB+S6jFtLfEn5hSc2hfzpy+7Nda6p4wpPTyhwFkorZ0qo2Yn5uL605fFnolWvCOwM8ETJ7QRLKEIoDcKSv0CczEs2MeMMhQmaUgM+d/VMoV9k7IVvAqq6YV/v0q1FXGRGnnkEaJMrQEg/W2DvSbLD6vrvoAQXa3rW6aH5IxRxl+Jnd6ItcHd61csbBS6rbgtz28ZiUPlUUGyYl1Z4BEMIPKCQjRuwlqll7xdnV29c/Hut+/pnujft6l/w+urjXrTFJMJJUNtU9vCnA4EojwOwHF90PoNB+KJAjDQkWMqJLag5/as7TS2ra6owowITiKr+eosAQZFy0/9Co+QBg1c79TPXgLz8752e3nLUt4oSePHXlk+0bI04oJqp8zC6HZ0DPqnMIxQvthwIlpWmSu6F+34rQwb8M72qweixmC2WUQyOREcyn+nao6PNU+0FUXSaMs0TyJCM50+q67ezHbp699ZXo4r19S57pXH8y0WQxl5f0MdDL0i2j/fhF57ogj3vVj45osXbG/lvmbL0idMBktpSWVMyRlicfUSwIKqb6d1LtB8ECvPFmceKfFRlCcaF4NY+vq9+3Lrzn07O3PnHqqifaP/xuSRXJ61H2mWWfD5nRkSgsBScRE4Et737s0ZPXDeQ9BDKixarQgSEtyHWlWcGDs0rAnGVetANGE9wO59UVEDHQ2N+QMbcj0VRaRbwfpBOKV/HEpvn/fv/CB/0sOXoIMltcxZXC2hn7H77o6z++6OvrZuwnRY60KtgMAMSRPCa7nwQAXkfVK6CSY94iFHeEr8Hqvu2cR59ecvuX5j/WYPU4Rb8lCjKCKxVz3GBLw67vLfpObn4okCPNerPvoebv/NtF90wRLd7DkH27AAHy8VmbwALjbr40WpGtS7+wsWG3VJTPzZYtBRzed4S/pWF3Dn4IxaSijQ27ty37/JUNu6DYFNICAMAs1fcbFX0eAAWXw2yCSttlpBQJm30PNd/3g+Zv15t9jixSkb/Czv2M8sPO8CslpM/HnM3N9z3UfF/Y7Ct+W1oUCGpQ9e8EkApLoSbZ3E8oDkVXNuzatuzWlvCefjc4JtQrBAX/gGE/Hghbkysfl741oZd/tPjejY07oUgUsQktNhQQXf8NtwMg1ngLmfWc5MTTtKmutsHqu3/h9+449ydVPFHoLqYYs8aO8LeEX9i27HMt4T2Dwp/ubYPCf2X4d/+6+N7VoZcd4ZuKDcYoTg9LB7Cis8fu6Yfphznhs7krjSoe9yTen5QipRSMDLF/uGH3uH4MCv+HG3Y/uOh+P0tWzIhWfjBmsORQWPpa/22X3cKv+JTztR/I1r3KDIKlvzL5x/uZnmGBjnsmI0PsZ/oxYkaA2VO5KxkFY+iLWd/+7va9e3YDuHzV6uWXbzz2rv3AY/Jv7xH3PSyjAxP5gTzi/SxOshAHTcfIEOpoPxxpXNWwa1qZAYAH8OOn1d2b7e/c/5Bt26bBN2xYCyVqqhBP4Gs/lA8/Jflkc0TDftwf5PFCxKfFzlQb7Ue/G7SlFbZ6v3n+5iqemD5mGBZad6nNj8vqGmv//n19fX0Abrjhhvnz5wshGENdDTY/Llt3KWOyuQFH+Fsaf/vpOVtjBZhuLEEaY8qPBxZ+98vzt8z1n/rG+f8yw+p1i/XsXhYw7HhJdfXCNFh3d/eWLVuUUk1NTTfddFMikQDAGLp6seMllcn1cUXg5tlbr2n6refjH6XJcU0Nsd9+zqP/s/QLH6p/QUwnMzhDdwRPtcqAHwBM09yyZUs0GgXg978XigX8eKpVdkcwaRqyUqzWiH1zweYmX7e3rW/JEqBTE6rVRqyY48FlglKI2xjOUyfbtlOr70evwScgbiPD1U+uNMK+yMdnPZv09DYrcXZ8EYb5yhAiBHzvzaaMu7eCAgI+ZJ6ALKR5w8xn5/hPefiTTsdrU1qERH0Y17ew+ITpUPEErm9h9WFkuLRWKjbTf+qaxufj3o0SaTlKgcSG5dQQgkxz4aVEQwgblhOySZZSiq+sO1jDY14NLms5SoCbRMsa2nQj6+sfxw8p0dePTTeyljXkjs30mAip+JKatgC3M1mUlQlajtIg4rj1evat21hVAP2DUOAApKJkEgE/vnUbu/V6JuLZHVOBfNxeWtvmVYw/jZ4hywopUVuNu29ly5v5gTcpwHsgRCgY/9Lf8KvX8pY1JOJpO510KEUBHltWc+g3XassTJIDkAlajpIhJWQMG68wNq4dcI9+0FHs5ssTwQ1BKHJiOR+VXOXZNdVylBjHARwF1QPAZzDHLqNEBS1HeUAcyHTIa0KUQZ6tWNYB6dSBSMVF8ED/Yq8qYmg5pg4EZQvfK9FmLYdmLIzEwf7muPARebMUu5RylGHRgYqGSOztW9Ivgl6t0y+ZHAaJfjdYqk+fejCSpxIzn+lcF2C2Z8f06kBZYfLEbyJX3HDwoYgT0u2HJ3Dm/PzUVScTMz38PUsgh8kTrV2r73zjzrbYuU+eupLzLEeJNWdgMDdih59ov8rytPJWseVImfHlw19NSCvIB39y8mOtnet5ORWbqziIZNQN3vPmpg673tuV+EWVY7QZBglGasCtuufIpp5kyNB+5IrB44+9e90zHes9L9hXJDkYSdOItXatGTEj9e8mcyPJ0D1HNg0Kf2mr2FQoJk+0dq7fcvK6YAF652IMnw+Vczn+yUdPXjfajBQmc5/tWqNA023pSv4Mt8R3nfmrekLB5eAk4tL3lTfuTBWCGvc7VPHE9q7VALQfmTOmjy7ERxS2W0mZccfhu7Z3ra4xYhM8ZaX8uOPwXQlpmd49qU9J0vXR3n9QgY6L083IpLhgFU/8KvKBvz907+7eS01ul085zrLCYO6gCGw+9nd3vXFHQc1A4eQwmJuVGSkCzN7Ve+kXDt376861IKVD1NEQlMmcrmTdXW98+cG3PjMo/IXej6AgcqS+w52Hv5JDQVI/s21pbmq7+4ttd0ecOpM5ugnBUBF+9auuNdceeLg1smriPtorvA9ITZ5o7VqTKpWfW6laTlKBft21+uXoRfcu+NFfhH9nkqjs8pJ5kCo72WmHv/HmP7RGVilQ0TYg8FiO4RD6K3luspFqQrudui+2fXVV6JXhCqTOtFLk9GqkV3XYYYO52S1lyQ8v5Rj9cOWJ3QYJBdrZs2JP77JRRWqnviLjFqk1mQcJ5VnhmRwFeuwmKB9LjqMIS6TKW08lSxjJ1AY/HYmZo7UI8NI823sgByPJeby1c33hhurGKLJmxstjCuNX9IJsgmIkGYk+t2ZMYfxSaZEiXzk4iX43mG5o3FtGFNnRfdlz3SsffucT426pUSltCSNJAGN2UlR1JuvHbKlRWi1S5CWHQSIurImHxj2HoCzmABgUgZ09y/f1XRK2esbdjKcMmxOCoqHxG9nrhOLC/0xk7ZjNeKrKJsEldzk4ZEJad//p9tTQuIfnlCGMpI+SEuyU3fjwiRv/s/0jfjbRNl4lcSVlAwGMJVNbvsVc36sDzXt7lvwysjYu/BEnlNrGy8+yWTRdFHLcUkOBanhsYfDYnt6lvvL4VrltAOhtHzQyMDW8ceRpGwA6iv+h/8ID/c0J6Rtwgz5mU3lnWecoB4DUjsOmd+urPKQMtw7tcmZIxQxyDRJjtiQuW3KXo1Iok02Hy7mFSMfUl+NMir9deYUyHRdSj1x+i+SYOhZRtzrz4xCpQiTnlQ/TUY4JqMTGv3CU3UiApnzQcmjSouXQpEXLoUmLlkOTFi2HJi1aDk1atByatGg5NGnRcmjSouXQpEXLoUmLlkOTFi2HJi1aDk1atByatGg5NGnRcmjSouXQpEXLoUmLlkOTFi2HJi1aDk1atByatGg5NGnRcmjSouXQpEXLoUmLlkOTFi2HJi1aDk1atByatGg5NGnRcmjSouXQpEXLoUmLlkOTFi2HJi1aDk1a/h8PhIMKgMNXaQAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Reel Deal">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:#08263d;color:#fff;font:16px/1.4 system-ui,sans-serif}
+main{max-width:30rem;margin:auto;padding:.75rem}
+h1{margin:0;font-size:1.5rem}
+canvas{width:100%;display:block;border-radius:16px;margin:.5rem 0;touch-action:none}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem;width:100%;background:#ffd34d;color:#241a00;margin-top:.4rem;touch-action:none;user-select:none;-webkit-user-select:none}
+button:disabled{opacity:.45}
+.bar{height:14px;background:#ffffff33;border-radius:9px;overflow:hidden;margin:.3rem 0}
+.bar i{display:block;height:100%;width:0;background:#4ade80}
+p{margin:.4rem 0;min-height:2.8em}
+main{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));column-gap:.3rem;align-content:start;padding:.4rem .6rem}
+main>*{grid-column:1/-1;min-width:0}
+h1{font-size:1.15rem}
+#stats,#saved{font-size:.8rem;line-height:1.3}
+#c{width:max(11rem,min(100%,calc((100vh - 28rem)*1.41)));width:max(11rem,min(100%,calc((100dvh - 28rem)*1.41)));justify-self:center;margin:.25rem 0}
+main p{margin:.15rem 0;min-height:2.6em;font-size:.9rem;line-height:1.3}
+main .bar{height:9px;margin:.1rem 0}
+main button{padding:.5rem .2rem;margin-top:.3rem;min-height:2.5rem}
+#act,#slack{grid-column:span 3}
+#sound,#trophy,#boardbtn,#again,#shopbtn,#open{grid-column:span 2;order:1;font-size:.8rem}
+#trophy[hidden]{display:none}
+#board,#shop,#index{order:2}label[for=place]{display:none}#place{order:2;margin-top:.3rem}#log{display:none}
+#cover{overflow:auto;justify-content:safe center!important;gap:.6rem!important}
+#cover img{width:min(50%,11rem,25vh)!important}
+#cover h1{font-size:2.2rem!important}
+</style>
+</head>
+<body>
+<div id="cover" style="position:fixed;inset:0;z-index:20;background:#08263d;color:#ffffff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;text-align:center;padding:1.5rem"><img src="data:image/png;base64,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" alt="" style="width:min(70%,16rem);border-radius:2rem;border:6px solid #fff"><h1 style="font-size:3rem;margin:0">Reel Deal</h1><p style="margin:0">50 fish. 10 levels. One trophy.</p><input id="uname" maxlength="16" placeholder="Choose a username" aria-label="Username" style="width:14rem;padding:.8rem;font:1.1rem system-ui;border-radius:12px;border:0;text-align:center"><input id="upass" type="password" maxlength="30" placeholder="Password" aria-label="Password" style="width:14rem;padding:.8rem;font:1.1rem system-ui;border-radius:12px;border:0;text-align:center"><p id="logmsg" role="alert" style="margin:0">New player? Choose a password of 4 or more characters.</p><button type="button" id="go" style="width:12rem;padding:1rem;font:700 1.2rem system-ui;border:0;border-radius:99px;background:#fff;color:#241a00">Start</button></div>
+<main>
+<h1>Reel Deal</h1>
+<div id="stats"></div>
+<small id="saved" role="status"></small>
+<canvas id="c" width="480" height="340" aria-label="Lake with your boat and fishing line"></canvas>
+<p id="msg" role="status">Tap Cast to start fishing.</p>
+<div>Catch<div class="bar"><i id="prog"></i></div>Line tension<div class="bar"><i id="ten"></i></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem"><button id="left">◀ Pull left</button><button id="right">Pull right ▶</button></div>
+<button id="act">Cast</button>
+<button id="slack">Give line</button>
+<button id="sound">🔊 Sound on</button>
+<button id="trophy" hidden>🏆 My trophy</button>
+<div id="win" hidden style="position:fixed;inset:0;overflow:auto;background:#08263df5;text-align:center;padding:calc(3rem + env(safe-area-inset-top,0px)) 1.5rem;z-index:5"><div style="font-size:5rem">🏆</div><h1>You win!</h1><p>You finished all 10 levels. You are a Master Angler.</p><p>Your reward: 100,000 coins, a solid gold boat and the Master Angler trophy.</p><button id="tobd">Join the leaderboard</button><button id="keep">Keep fishing</button></div>
+<button id="boardbtn">🥇 Leaderboard</button>
+<div id="board" hidden style="background:#ffffff18;border-radius:12px;padding:.6rem;margin-top:.4rem"><div id="scores"></div>
+</div>
+<button id="again">🔄 Start again</button>
+<button id="shopbtn">🛒 Shop</button>
+<div id="shop" hidden></div>
+<label for="place">Fishing spot</label><select id="place" style="width:100%;padding:.6rem;font:inherit;border-radius:10px"></select>
+<button id="open">Fish index</button>
+<div id="index" hidden style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-top:.5rem"></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let g=$('c').getContext('2d');
+// five species per level, easiest first: name,colour,shape
+const DATA=`Minnow,#cbd5e1,n;Bluegill,#60a5fa,r;Perch,#a3e635,ns;Roach,#e5e7eb,n;Goldfish,#fb923c,r
+Trout,#fda4af,nd;Chub,#a8a29e,n;Dace,#bae6fd,n;Grayling,#a5b4fc,nf;Smallmouth Bass,#84cc16,ns
+Carp,#ca8a04,r;Tench,#4d7c0f,n;Bream,#d6d3d1,r;Crappie,#e2e8f0,rd;Catfish,#78716c,c
+Pike,#16a34a,ls;Zander,#65a30d,ls;Walleye,#eab308,n;Largemouth Bass,#15803d,n;Eel,#854d0e,e
+Salmon,#fa8072,nd;Sea Trout,#94a3b8,nd;Sturgeon,#57534e,lf;Muskie,#a3a548,ls;Arctic Char,#f87171,nd
+Mackerel,#0ea5e9,ls;Sea Bass,#64748b,n;Cod,#a16207,cd;Flounder,#b45309,fd;Pufferfish,#fde047,p
+Clownfish,#f97316,rs;Parrotfish,#2dd4bf,r;Lionfish,#dc2626,psf;Red Snapper,#ef4444,n;Barracuda,#9ca3af,l
+Mahi-Mahi,#22c55e,nf;Tuna,#1d4ed8,n;Wahoo,#0369a1,ls;Stingray,#6b7280,f;Moray Eel,#a3e635,ed
+Halibut,#92400e,f;Swordfish,#3b82f6,w;Sailfish,#2563eb,wf;Blue Marlin,#1e40af,w;Anglerfish,#7c2d12,a
+Golden Carp,#facc15,rd;Oarfish,#f43f5e,ef;Hammerhead,#475569,h;Great White Shark,#94a3b8,sf;Coelacanth,#4338ca,cdf`;
+const FISH=DATA.split('\n').flatMap((row,l)=>row.split(';').map((x,i)=>{const [name,c,k]=x.split(',');return{name,c,k,lv:l+1,coins:Math.round([3,10,22,50,120][i]*Math.pow(1.6,l)),pull:.6+l*.14+i*.04,n:15+l*2.5+i*2}}));
+// place, sky, water, scenery, catches to unlock
+const LV=[['Village Pond','#aee1ff','#2a93c4','reed',0],['Pine River','#cdeccf','#1b7f79','pine',3],['Willow Lake','#ffe3a8','#4a8a6b','tree',7],['Mountain Loch','#c7d2fe','#31628f','peak',12],['Frozen Fjord','#e0f2fe','#2c6e91','ice',18],['Harbour','#fbcfe8','#3b6c8f','town',25],['Coral Reef','#7dd3fc','#0ea5b7','palm',33],['Sunset Bay','#fb9a62','#7a4b8f','palm',42],['Storm Coast','#64748b','#1e3a52','rain',52],['Midnight Trench','#0f1438','#071c3d','star',64]];
+let s={coins:0,rod:1,bait:1,log:{},place:0};
+try{s=Object.assign(s,JSON.parse(localStorage.getItem(localStorage.getItem('reel-user')?'reel:'+localStorage.getItem('reel-user'):'reel'))||{})}catch(e){}
+if(s.log.Shark){s.log['Great White Shark']=s.log.Shark;delete s.log.Shark}
+let state='idle',fish,timer=0,prog=0,ten=0,hold=false,slack=false,side=0,dir=1,turn=0,t=0,last=0,scroll=0,spin=0,drops=[];
+const say=m=>{if($('msg').textContent!==m)$('msg').textContent=m};
+if(!s.lc)s.lc=LV.map((l,i)=>FISH.filter(f=>f.lv===i+1).reduce((a,f)=>a+(s.log[f.name]||0),0));
+if(!s.fix){s.lc=Array(10).fill(0);s.place=0;s.fix=1}
+if(s.fix<2){s.coins=0;s.log={};s.won=false;s.fix=2}
+const blank=()=>({coins:0,rod:1,bait:1,log:{},place:0,lc:Array(10).fill(0),fix:2});
+const need=n=>n*5;
+const maxLv=()=>{let n=1;while(n<10&&s.lc[n-1]>=need(n))n++;return n};
+const level=()=>Math.min(s.place||maxLv(),maxLv());
+let inGame=false,cloud=null,saving=Promise.resolve();
+function save(){
+  if(inGame)s.at=Date.now();
+  let local=true;
+  try{localStorage.setItem(s.name?'reel:'+s.name.toLowerCase():'reel',JSON.stringify(s))}catch(e){local=false}
+  if(!inGame)return;
+  const show=m=>$('saved').textContent=m,phone=local?'Saved on this device only.':'NOT SAVED. This browser is blocking storage.';
+  if(!cloud){show(phone);return}
+  cloud[s.name.toLowerCase()]=JSON.parse(JSON.stringify(s));
+  show('Saving…');
+  saving=saving.then(()=>db.doc('saves/'+uid).set({profiles:cloud})).then(()=>show('Saved to your account ✓')).catch(()=>show(phone))
+}
+function ui(){
+  save();
+  const n=level();
+  $('stats').textContent='Coins: '+s.coins+'. Level '+n+': '+LV[n-1][0]+'. Fish caught here: '+Math.min(s.lc[n-1],need(n))+' of '+need(n)+(s.lc[n-1]>=need(n)?' (complete)':'');
+  if(!$('shop').hidden)shop();
+  const p=$('place');p.replaceChildren(...LV.map((l,i)=>{const o=new Option((i+1)+'. '+l[0]+(i<maxLv()?'':' 🔒'),i+1);o.disabled=i>=maxLv();return o}));p.value=n;p.disabled=state!=='idle';
+  $('act').textContent={idle:'Cast',wait:'Wait for a bite',bite:'Strike!',reel:'Hold to reel'}[state];
+  ['left','right','slack'].forEach(k=>$(k).disabled=state!=='reel');
+  if(!$('index').hidden)book()
+}
+$('place').onchange=e=>{s.place=+e.target.value===maxLv()?0:+e.target.value;ui()};
+const SHOP=[['rod','🎣 Carbon rod','Line tension builds more slowly',60,8],['reel','⚙️ Fast reel','Fish come in quicker',80,8],['line','🧵 Braided line','Takes more strain before snapping',100,6],['bait','🪱 Better bait','Quicker bites and more rare fish',40,8],['hook','🍀 Lucky hook','Each level adds 15% more coins',150,8],['boat','⛵ Boat upgrade','New paint, then a flag, then gold',500,4]];
+function shop(){
+  $('shop').replaceChildren(...SHOP.map(([k,name,what,cost,max])=>{
+    const lv=s[k]||1,price=cost*lv*lv,b=document.createElement('button'),d=document.createElement('div');
+    d.style.cssText='background:#ffffff18;border-radius:12px;padding:.6rem;margin-top:.5rem';
+    b.textContent=lv>=max?'Maxed':'Buy level '+(lv+1)+': '+price+' coins';
+    b.disabled=lv>=max||s.coins<price||state!=='idle';
+    b.onclick=()=>{s.coins-=price;s[k]=lv+1;ui()};
+    d.append(name+' (level '+lv+' of '+max+'). '+what+'.',b);return d
+  }))
+}
+$('shopbtn').onclick=()=>{const x=$('shop');x.hidden=!x.hidden;$('shopbtn').textContent=x.hidden?'🛒 Shop':'Close shop';if(!x.hidden)shop()};
+function book(){
+  const found=FISH.filter(f=>s.log[f.name]).length,head=document.createElement('b');
+  head.style.gridColumn='1/-1';head.textContent=found+' of '+FISH.length+' species found. '+(s.indexDone?'Reward earned!':'Find all 50 for 250,000 coins.');
+  $('index').replaceChildren(head,...FISH.map(f=>{
+    const d=document.createElement('div'),c=document.createElement('canvas'),got=s.log[f.name];
+    d.style.cssText='background:#ffffff18;border-radius:10px;padding:.4rem;font-size:.85rem';
+    c.width=200;c.height=90;c.style.margin=0;const main=g;g=c.getContext('2d');
+    fishShape(100,45,{...f,n:42,c:got?f.c:'#334155'},1,0);g=main;
+    d.append(c,(got?f.name+' × '+got+', '+f.coins+' coins':'???')+' (level '+f.lv+')');return d
+  }))
+}
+$('open').onclick=()=>{const x=$('index');x.hidden=!x.hidden;x.style.display=x.hidden?'none':'grid';$('open').textContent=x.hidden?'Fish index':'Close fish index';if(!x.hidden)book()};
+$('index').style.display='none';
+function pick(){
+  const L=level(),pool=FISH.filter(f=>f.lv===L||(f.lv===L-1&&Math.random()<.3));
+  const w=pool.map((f,i)=>(6-i%5)+s.bait*(i%5)*.3);
+  let r=Math.random()*w.reduce((a,b)=>a+b);
+  return pool[w.findIndex(x=>(r-=x)<0)]
+}
+function splash(x,y,n){for(let i=0;i<n;i++)drops.push({x,y,vx:(Math.random()-.5)*160,vy:-Math.random()*170,life:.8})}
+function end(m){state='idle';hold=slack=false;side=prog=ten=0;say(m);ui()}
+function press(){
+  if(state==='idle'){state='wait';timer=1.5+Math.random()*4/(1+s.bait*.2);say('Line is out. Watch the float.')}
+  else if(state==='wait'){end('Too early! You scared it off.');return}
+  else if(state==='bite'){state='reel';fish=pick();prog=.25;ten=.2;turn=1.5;dir=Math.random()<.5?-1:1;hold=true;splash(340,132,20)}
+  else hold=true;
+  ui()
+}
+function bind(id,down,up){
+  const b=$(id);
+  b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);down()};
+  b.onpointerup=b.onpointercancel=up;
+  b.onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();down()}};
+  b.onkeyup=up
+}
+bind('act',press,()=>hold=false);
+bind('left',()=>side=-1,()=>side=0);
+bind('right',()=>side=1,()=>side=0);
+bind('slack',()=>slack=true,()=>slack=false);
+const thrash=()=>Math.sin(t*(1.6+level()*.08))>.75;
+function update(dt){
+  scroll+=dt*(state==='idle'?60:6);
+  drops=drops.filter(p=>(p.life-=dt)>0);drops.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=400*dt});
+  if(state==='wait'&&(timer-=dt)<0){state='bite';timer=1.3-level()*.06;splash(340,132,8);say('BITE! Tap now!');ui()}
+  else if(state==='bite'&&(timer-=dt)<0)end('It got away. Be quicker next time.');
+  else if(state==='reel'){
+    if((turn-=dt)<0){dir=-dir;turn=Math.max(.7,2.6-fish.lv*.16)+Math.random()}
+    const good=side===-dir,rage=thrash(),pull=fish.pull;
+    say(rage?'IT’S THRASHING! Give line!':'Fish runs '+(dir<0?'LEFT':'RIGHT')+'. Pull '+(dir<0?'right':'left')+'!');
+    if(rage&&Math.random()<dt*9)splash(390-prog*190+dir*35,132,5);
+    if(hold&&!slack)spin+=dt*12;
+    prog+=dt*(slack?-.06:hold?(good?.19:.06)*(1+((s.reel||1)-1)*.08):-.035*pull);
+    ten=Math.max(0,ten+dt*(slack?-.8:hold?.3*pull*(good?.55:1.4)*(rage?2.1:1)/(1+(s.rod-1)*.2):-.35));
+    if(ten>=1+((s.line||1)-1)*.08)end('Snap! The line broke.');
+    else if(prog<=0)end('The '+fish.name+' escaped.');
+    else if(prog>=1){const before=maxLv(),isNew=!s.log[fish.name];s.lc[level()-1]++;const won=Math.round(fish.coins*(1+((s.hook||1)-1)*.15));s.coins+=won;s.log[fish.name]=(s.log[fish.name]||0)+1;if(maxLv()>before)s.place=0;end((maxLv()>before?'LEVEL UP! Welcome to level '+maxLv()+'. ':'')+(isNew?'NEW SPECIES! ':'')+fish.name+' landed, +'+won+' coins');checkWin()}
+  }
+  $('prog').style.width=Math.min(1,prog)*100+'%';
+  $('ten').style.width=Math.min(1,ten)*100+'%';
+  $('ten').style.background=ten>.7?'#ef4444':'#4ade80'
+}
+const box=(c,x,y,w,h)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+const dot=(c,x,y,rx,ry)=>{g.fillStyle=c;g.beginPath();g.ellipse(x,y,rx,ry,0,0,7);g.fill()};
+const poly=(c,p)=>{g.fillStyle=c;g.beginPath();p.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.fill()};
+const curve=(c,w,a,b,e)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(...a);g.quadraticCurveTo(...b,...e);g.stroke()};
+// shape letter first, then s=stripes, d=dots, f=tall fin
+function fishShape(x,y,f,d,wag){
+  const {c,k,n}=f,b=k[0],m=k.slice(1),h=n*({r:.65,f:.3,p:.8,l:.25,e:.13,w:.28,s:.36,h:.34,c:.42,a:.7}[b]||.42),w=Math.sin(wag)*h*.5;
+  if(b==='e'){curve(c,h*2,[x+d*n,y],[x,y+w*8],[x-d*n*1.4,y-w*3])}
+  else{poly(c,[[x-d*n*.7,y],[x-d*n*1.45,y-h-5+w],[x-d*n*1.2,y+w],[x-d*n*1.45,y+h+5+w]]);dot(c,x,y,n,h)}
+  if('sh'.includes(b)||m.includes('f'))poly(c,[[x-n*.4,y-h*.7],[x-d*n*.3,y-h-n*.4],[x+n*.3,y-h*.7]]);
+  if(b==='w')poly(c,[[x+d*n*.8,y-4],[x+d*n*1.9,y],[x+d*n*.8,y+3]]);
+  if(b==='h')box(c,x+d*n*.85-5,y-h-4,11,h*2+8);
+  if(b==='p')for(let i=0;i<6.2;i+=.6)dot(c,x+Math.cos(i)*n*1.08,y+Math.sin(i)*h*1.08,3,3);
+  if(b==='c'){curve('#222',1.5,[x+d*n*.9,y+3],[x+d*n*1.3,y],[x+d*n*1.3,y+14])}
+  if(b==='a'){curve(c,2,[x+d*n*.4,y-h],[x+d*n,y-h*2],[x+d*n*1.3,y-h]);dot('#fef08a',x+d*n*1.3,y-h,4,4)}
+  dot('#ffffff40',x,y+h*.4,n*.7,h*.35);
+  if(m.includes('s'))for(let i=-1;i<2;i++)box('#0006',x+i*n*.35,y-h*.7,n*.1,h*1.4);
+  if(m.includes('d'))for(let i=-2;i<3;i++)dot('#0007',x+i*n*.22,y-h*.3+(i&1)*4,2,2);
+  dot('#fff',x+d*n*.65,y-h*.2,4,4);dot('#111',x+d*n*.67,y-h*.2,2,2)
+}
+function scene(kind){
+  for(let i=0;i<6;i++){const x=600-(scroll*.6+i*125)%720,o=i%2*18;
+    if(kind==='reed'){for(let j=0;j<5;j++)box('#4d7c0f',x+j*7,95+j*7%20,3,40);dot('#78350f',x+1,95,3,9)}
+    else if(kind==='pine'){poly('#14532d',[[x-30,130],[x,55+o],[x+30,130]])}
+    else if(kind==='tree'){box('#713f12',x-4,90,8,40);dot('#65a30d',x,82+o/2,30,26)}
+    else if(kind==='peak'||kind==='ice'){const top=40+o;poly(kind==='ice'?'#f8fafc':'#475569',[[x-75,130],[x,top],[x+75,130]]);poly(kind==='ice'?'#bae6fd':'#fff',[[x-18,top+22],[x,top],[x+18,top+22]])}
+    else if(kind==='town'){box(['#b45309','#0f766e','#9f1239'][i%3],x,80+o,55,50);poly('#44403c',[[x-4,80+o],[x+27,60+o],[x+59,80+o]]);box('#fef08a',x+12,95+o,10,12)}
+    else if(kind==='palm'){curve('#92400e',7,[x,130],[x-8,95],[x+8,70+o]);for(let j=-2;j<3;j++)curve('#15803d',5,[x+8,70+o],[x+8+j*16,52+o],[x+8+j*26,80+o])}
+    else poly('#1f2937',[[x-90,130],[x-30,95+o],[x+10,105],[x+60,130]])}
+  if(kind==='rain')for(let i=0;i<60;i++)box('#cbd5e1aa',(i*83+t*90)%480,(i*47+t*420)%240,1,12);
+  if(kind==='star')for(let i=0;i<40;i++)box('#fff',i*97%480,i*37%90,2,2)
+}
+function draw(){
+  const [,sky,sea,kind]=LV[level()-1];
+  box(sky,0,0,480,130);dot(kind==='star'?'#e2e8f0':'#ffe27a',420,32,20,20);scene(kind);
+  box(sea,0,130,480,210);box('#0003',0,200,480,140);box('#0004',0,270,480,70);
+  for(let i=0;i<24;i++)box('#ffffff44',480-(scroll+i*67)%500,135+i*29%100,18,2);
+  for(let i=0;i<9;i++)curve('#0006',5,[i*60+10,340],[i*60+Math.sin(t+i)*20,315],[i*60+15,290+i%3*12]);
+  for(let i=0;i<3;i++){const bx=(t*25+i*170)%540-30,by=30+i*14+Math.sin(t*3+i)*4;curve('#334155',2,[bx-9,by],[bx-4,by-7],[bx,by]);curve('#334155',2,[bx,by],[bx+4,by-7],[bx+9,by])}
+  for(let i=0;i<14;i++)dot('#ffffff55',i*79%480,340-(t*(12+i%5*6)+i*31)%200,2,2);
+  const y=130+Math.sin(t*2)*4,reel=state==='reel';
+  const fx=reel?390-prog*190+dir*35+(thrash()?Math.sin(t*25)*9:0):340,fy=reel?235-prog*65+Math.sin(t*7)*14:138+(state==='bite'?12:Math.sin(t*3)*3);
+  const bt=s.boat||1;poly(['#7c2d12','#1d4ed8','#b91c1c','#d4a017'][bt-1],[[25,y-20],[175,y-20],[148,y+14],[52,y+14]]);box('#fde68a',28,y-18,144,4);for(let i=0;i<3;i++)dot('#fde68a',70+i*30,y-2,5,5);if(bt>2){box('#3b2a14',34,y-70,3,50);poly('#facc15',[[37,y-70],[62,y-62],[37,y-54]])}
+  const lean=reel?-ten*14:0;
+  poly('#dc2626',[[78,y-20],[104,y-20],[102+lean,y-56],[82+lean,y-56]]);dot('#f2c29b',91+lean,y-69,12,12);box('#14532d',76+lean,y-83,31,8);
+  const bend=reel?ten:state==='bite'?.3:0,hand=[105+lean,y-40],tip=[205-bend*8,y-105+bend*85];
+  curve('#f2c29b',6,[92+lean,y-50],[95+lean,y-34],hand);
+  curve('#3b2a14',4,hand,[165,y-105-bend*15],tip);
+  dot('#cbd5e1',hand[0]+8,hand[1]-2,7,7);curve('#111',2.5,[hand[0]+8,hand[1]-2],[hand[0]+8,hand[1]-2],[hand[0]+8+Math.cos(spin)*10,hand[1]-2+Math.sin(spin)*10]);
+  if(state!=='idle'){
+    curve(ten>.7?'#fca5a5':'#fff',1.3,tip,[(tip[0]+fx)/2,(tip[1]+fy)/2+(reel?(1-ten)*35:30)],[fx,fy]);
+    if(reel)fishShape(fx-dir*fish.n*.6,fy,fish,dir,t*(thrash()?28:12));
+    else{dot('#ef4444',fx,fy,7,7);dot('#fff',fx,fy-5,5,3)}
+  }else curve('#fff',1,tip,tip,[tip[0]+4,tip[1]+30]);
+  drops.forEach(p=>dot('#ffffffcc',p.x,p.y,2.5,2.5))
+}
+function loop(now){const dt=Math.min(.05,(now-last)/1000||0);last=now;t+=dt;update(dt);draw();requestAnimationFrame(loop)}
+let ac,vol,muted=false,beat=0;
+function note(f,len,v,type){const o=ac.createOscillator(),a=ac.createGain(),n=ac.currentTime;o.type=type;o.frequency.value=f;a.gain.setValueAtTime(0,n);a.gain.linearRampToValueAtTime(v,n+.08);a.gain.exponentialRampToValueAtTime(.001,n+len);o.connect(a).connect(vol);o.start(n);o.stop(n+len)}
+function music(){
+  if(ac){if(!muted&&!document.hidden)ac.resume();return}
+  const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+  ac=new C();vol=ac.createGain();vol.connect(ac.destination);
+  const buf=ac.createBuffer(1,ac.sampleRate*4,ac.sampleRate),d=buf.getChannelData(0);
+  for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*(.6+.4*Math.sin(i/d.length*Math.PI*4));
+  const src=ac.createBufferSource(),f=ac.createBiquadFilter(),g2=ac.createGain();src.buffer=buf;src.loop=true;f.type='lowpass';f.frequency.value=450;g2.gain.value=.06;src.connect(f).connect(g2).connect(vol);src.start();
+  setInterval(()=>{if(ac.state!=='running')return;const fight=state==='reel',tune=[262,330,392,440,392,330,294,330];if(fight||beat%2===0)note(tune[(fight?beat:beat/2)%8],fight?.4:1.4,.07,'triangle');if(beat%8===0)note(131,3,.08,'sine');beat++},350)
+}
+addEventListener('pointerdown',music);addEventListener('keydown',music);
+document.addEventListener('visibilitychange',()=>{if(ac)document.hidden||muted?ac.suspend():ac.resume()});
+$('sound').onclick=()=>{music();muted=!muted;$('sound').textContent=muted?'🔇 Sound off':'🔊 Sound on';if(ac)muted?ac.suspend():ac.resume()};
+function checkWin(){
+  if(!s.indexDone&&FISH.every(f=>s.log[f.name])){s.indexDone=true;s.coins+=250000;ui();say('FISH INDEX COMPLETE! You are a Legend Angler. Reward: 250,000 coins.')}
+  post();
+  if(s.lc[9]<need(10))return;
+  $('trophy').hidden=false;
+  if(s.won)return;
+  s.won=true;s.coins+=100000;s.boat=4;ui();post();$('win').hidden=false;
+  if(ac)[523,659,784,1047].forEach((f,i)=>setTimeout(()=>note(f,1,.2,'triangle'),i*200))
+}
+$('keep').onclick=()=>$('win').hidden=true;
+$('trophy').onclick=()=>$('win').hidden=false;
+let db=null,uid=null;
+const ready=(async()=>{try{if(!window.claude)return;const d=await window.claude.use('db'),u=await window.claude.use('user');if(d&&u){uid=await u.id();db=d;if(!$('board').hidden)showBoard()}}catch(e){}})();
+async function showBoard(note){
+  let rows=localBoard(),shared=false;
+  if(db)try{const q=await db.collection('scores').orderBy('coins','desc').limit(10).get();rows=q.docs.map(x=>x.data());shared=true}catch(e){}
+  const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text}),list=el('ol','');
+  [...rows].sort((a,b)=>b.coins-a.coins).slice(0,10).forEach(r=>list.append(el('li',String(r.name).slice(0,16)+': '+Number(r.coins).toLocaleString()+' coins')));
+  $('scores').replaceChildren(el('b',shared?'Top anglers':'Top runs on this device'),rows.length?list:el('p',s.won?'No scores yet.':'Finish all 10 levels to get on the board.'),el('small',note||''))
+}
+let queue=Promise.resolve();
+function localBoard(){try{return JSON.parse(localStorage.getItem('reel-board'))||[]}catch(e){return[]}}
+function post(){
+  if(!s.won||!s.name)return;
+  const e={name:s.name,coins:s.coins};
+  try{const rows=localBoard(),old=rows.find(r=>r.name===e.name);if(!old)rows.push(e);else if(old.coins<e.coins)old.coins=e.coins;localStorage.setItem('reel-board',JSON.stringify(rows))}catch(x){}
+  if(db)queue=queue.then(async()=>{const ref=db.doc('scores/'+uid),old=await ref.get();if(!old.exists||old.data().coins<e.coins)await ref.set(e)}).catch(()=>{})
+}
+const openBoard=()=>{$('board').hidden=false;showBoard()};
+$('boardbtn').onclick=()=>{if($('board').hidden)openBoard();else $('board').hidden=true};
+$('tobd').onclick=()=>{$('win').hidden=true;openBoard();$('board').scrollIntoView()};
+$('again').onclick=()=>{
+  const b=$('again');
+  if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Tap again to wipe coins, upgrades and fish';setTimeout(()=>{b.dataset.sure='';b.textContent='🔄 Start again'},4000);return}
+  s=Object.assign(blank(),{name:s.name});
+  b.dataset.sure='';b.textContent='🔄 Start again';$('trophy').hidden=$('win').hidden=true;end('New game. Your leaderboard score stays.');if(!$('board').hidden)showBoard()
+};
+$('uname').value=s.name||'';
+$('go').onclick=async()=>{
+  const name=$('uname').value.trim();
+  if(!name){$('uname').placeholder='Type a username first';$('uname').focus();return}
+  const pw=$('upass').value;
+  if(pw.length<4){$('logmsg').textContent='Type a password of 4 or more characters.';return}
+  let d=null;try{d=JSON.parse(localStorage.getItem('reel:'+name.toLowerCase()))}catch(e){}
+  $('logmsg').textContent='Loading your game…';
+  await Promise.race([ready,new Promise(r=>setTimeout(r,5000))]);
+  cloud=null;
+  if(db)try{const c=await db.doc('saves/'+uid).get();cloud=c.exists?JSON.parse(JSON.stringify(c.data().profiles||{})):{};const r=cloud[name.toLowerCase()];if(r&&(!d||(r.at||0)>(d.at||0)))d=JSON.parse(JSON.stringify(r))}catch(e){}
+  const next=d||(s.name&&s.name.toLowerCase()!==name.toLowerCase()?blank():s);
+  let h=5381;for(const ch of name.toLowerCase()+':'+pw)h=(h*33^ch.charCodeAt(0))>>>0;
+  if(next.pw&&next.pw!==h){$('logmsg').textContent='Wrong password. Try again.';$('upass').value='';return}
+  s=next;s.name=name;s.pw=h;$('upass').value='';
+  try{localStorage.setItem('reel-user',name.toLowerCase())}catch(e){}
+  inGame=true;$('cover').style.display='none';music();$('trophy').hidden=true;end('Welcome, '+name+'! Your progress saves automatically.');checkWin()
+};
+ui();requestAnimationFrame(loop);
+</script>
+</body>
+</html>
